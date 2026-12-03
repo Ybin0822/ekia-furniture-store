@@ -1,0 +1,198 @@
+/* General Page  */
+html,
+body {
+    font-family: 'Arial', sans-serif;
+    height: 100vh;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+}
+
+/* Flex container */
+.page-wrapper {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    /* full viewport height */
+}
+
+/* Main content grows to push footer down */
+.site-main {
+    flex: 1;
+}
+
+/* ==================== Header Layout ==================== */
+.site-header {
+    width: 100%;
+    border-bottom: 2px solid var(--bg-color1);
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    position: sticky;
+    top: 0;
+    z-index: 998;
+    background-color: var(--bg-color);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header-top {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+    /* vertical and horizontal padding */
+    gap: 20px;
+}
+
+/* Logo */
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    width: 12%;
+    color: #0058A3;
+    /* IKEA blue */
+    text-decoration: none;
+}
+
+/* Search bar */
+.search-bar {
+    flex: 1;
+}
+
+.search-bar input {
+    width: 100%;
+    padding: 10px 14px;
+    border: 2px solid var(--bg-color2);
+    border-radius: 6px;
+    font-size: 15px;
+    box-sizing: border-box;
+    background-color: var(--bg-color1);
+}
+
+/* Cart / Saved / Login group */
+.user-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.user-actions .action {
+    text-decoration: none;
+    color: var(--text-color);
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.profile-wrapper {
+    position: relative;
+}
+
+.profile-wrapper>.hidden {
+    display: none;
+}
+
+.profile-option-card {
+    position: absolute;
+    right: 0;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 1px 4px var(--bg-color2);
+}
+
+.profile-option {
+    background-color: var(--bg-color1);
+    padding: 12px 30px;
+    border-bottom: 2px solid transparent;
+    transition: 0.2s ease;
+    color: var(--text-color);
+    cursor: pointer;
+}
+
+/* Navigation list */
+.main-nav ul {
+    display: flex;
+    justify-content: space-evenly;
+    width: 100%;
+    gap: 25px;
+    padding: 12px 20px;
+    list-style: none;
+    margin: 0;
+}
+
+/* .main-nav a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+} */
+
+/* ===============================Footer layout======================= */
+.site-footer {
+    background-color: var(--bg-color1);
+    padding: 24px 40px;
+    box-sizing: border-box;
+    border-top: 1px solid var(--text-color2);
+    margin-top: 40px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.footer-left p {
+    margin: 0;
+}
+
+.footer-right a {
+    margin-left: 16px;
+}
+
+/* ======================== Toast Message ============================ */
+#toast,
+#error-toast {
+    position: fixed;
+    color: var(--bg-color1);
+    background: var(--text-color2);
+    border: 1px solid var(--text-color1);
+    font-weight: 700;
+    border-radius: 5px;
+    padding: 10px 20px;
+    left: 50%;
+    transform: translate(-50%, 0);
+    z-index: 999;
+
+    top: -30px;
+    opacity: 0;
+}
+
+#toast:not(:empty),
+#error-toast:not(:empty) {
+    animation: fade 4s;
+}
+
+@keyframes fade {
+    0% {
+        top: -30px;
+        opacity: 0;
+    }
+
+    10% {
+        top: 30px;
+        opacity: 1;
+    }
+
+    85% {
+        top: 30px;
+        opacity: 1;
+    }
+
+    100% {
+        top: 30px;
+        opacity: 0
+    }
+}

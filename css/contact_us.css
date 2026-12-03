@@ -1,0 +1,74 @@
+/* Page wrapper */
+.contact-page {
+    padding: 20px;
+    width: 100%;
+}
+
+/* Title */
+.page-title {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 32px;
+    color: #0058a3;
+}
+
+/* Flex container */
+.contact-container {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    width: 100%;
+}
+
+/* Left column */
+.contact-left {
+    flex: 1;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.contact-left h2 {
+    margin-bottom: 15px;
+    color: #0058a3;
+}
+
+.contact-info p {
+    margin: 12px 0;
+    line-height: 1.6;
+}
+
+/* Right column */
+.contact-right {
+    flex: 1.2;
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.contact-right h2 {
+    margin-bottom: 15px;
+    color: #0058a3;
+
+}
+
+/* Map */
+#map {
+    width: 100%;
+    /* keep the longer map width */
+    height: 400px;
+    border-radius: 10px;
+}
+
+/* Responsive (mobile) */
+@media (max-width: 900px) {
+    .contact-container {
+        flex-direction: column;
+    }
+
+    #map {
+        height: 300px;
+    }
+}
