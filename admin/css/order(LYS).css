@@ -1,0 +1,330 @@
+/* =========================================
+   ADMIN ORDER MANAGEMENT STYLES
+   ========================================= */
+.admin-main {
+    padding: 30px;
+    background: var(--bg-color);
+    min-height: 100vh;
+}
+
+.admin-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.page-header h1 {
+    margin: 0;
+    font-size: 2em;
+}
+
+/* Statistics Cards */
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    background: var(--bg-color1);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.stat-content {
+    flex: 1;
+}
+
+.stat-label {
+    font-size: 0.9em;
+    color: var(--text-color);
+    margin-bottom: 5px;
+}
+
+.stat-value {
+    font-size: 2em;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+.stat-revenue {
+    font-size: 0.95em;
+    color: #28a745;
+    font-weight: 600;
+    margin-top: 5px;
+}
+
+/* Filters */
+.filters-section {
+    background: var(--bg-color1);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.filter-form {
+    display: flex;
+    gap: 20px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+}
+
+.filter-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.filter-group label {
+    font-weight: 600;
+    font-size: 0.9em;
+}
+
+.filter-group select,
+.filter-group input[type="text"] {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1em;
+}
+
+.search-group {
+    flex: 1;
+    min-width: 300px;
+}
+
+.search-group input {
+    width: 100%;
+}
+
+/* Orders Table */
+.orders-table-container {
+    background: var(--bg-color1);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.orders-table thead {
+    background: var(--bg-color2);
+}
+
+.orders-table th {
+    padding: 15px;
+    text-align: left;
+    font-weight: 600;
+    color: #333;
+    border-bottom: 2px solid #dee2e6;
+}
+
+.orders-table td {
+    padding: 15px;
+    border-bottom: 1px solid #f0f0f0;
+    vertical-align: middle;
+}
+
+.order-row:hover {
+    background: var(--bg-color1);
+}
+
+.order-id strong {
+    color: #0051ba;
+}
+
+.customer-info {
+    max-width: 200px;
+}
+
+.customer-name {
+    font-weight: 600;
+    margin-bottom: 3px;
+}
+
+.customer-email {
+    font-size: 0.85em;
+    color: #666;
+}
+
+.amount strong {
+    color: #28a745;
+}
+
+.points-info {
+    font-size: 0.85em;
+    color: #ff9500;
+    margin-top: 3px;
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 0.85em;
+    font-weight: 600;
+}
+
+.status-badge.status-paid { background: #fff3cd; color: #856404; }
+.status-badge.status-packaged { background: #cfe2ff; color: #084298; }
+.status-badge.status-delivered { background: #d1e7dd; color: #0f5132; }
+.status-badge.status-cancelled { background: #f8d7da; color: #721c24; }
+
+
+/* =========================================
+   UPDATED ACTIONS STYLES (RIGHT ALIGNED)
+   ========================================= */
+
+/* Align Header to the Right */
+.text-right {
+    text-align: right;
+}
+
+/* Align Table Cell Content to the Right */
+.actions-cell {
+    text-align: right;
+}
+
+/* Wrapper for buttons to ensure they flow correctly */
+.actions-wrapper {
+    display: flex;
+    justify-content: flex; /* Pushes content to the right side */
+    gap: 12px; /* Adds space between the two buttons */
+}
+
+/* Neutral/Gray Button Style */
+.btn-neutral {
+    background: var(--bg-color1);
+    color: var(--text-color);
+    border: 1px solid #ced4da;
+    transition: all 0.2s;
+}
+
+.btn-neutral:hover {
+    background: var(--bg-color2);
+    color: var(--text-color);
+    border-color: #adb5bd;
+}
+
+/* Standard Buttons */
+.btn {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-primary { background: #0051ba; color: white; }
+.btn-secondary { background: #6c757d; color: white; }
+
+.btn-small {
+    padding: 8px 14px;
+    font-size: 0.85em;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+
+/* Modal Styles */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.modal.show {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background: var(--bg-color1);
+    padding: 30px;
+    border-radius: 12px;
+    max-width: 500px;
+    width: 90%;
+    position: relative;
+}
+
+.modal-large {
+    max-width: 800px;
+}
+
+.close {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 2em;
+    cursor: pointer;
+    color: #999;
+}
+
+.close:hover { color: #333; }
+
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; margin-bottom: 8px; font-weight: 600; }
+
+.status-select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1em;
+}
+
+.current-status-display {
+    padding: 10px;
+    background: #f8f9fa;
+    border-radius: 6px;
+    font-weight: 600;
+}
+
+.modal-actions {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+.alert {
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.alert-success {
+    background: #d1e7dd;
+    color: #0f5132;
+    border: 1px solid #badbcc;
+}
+
+.empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    color: #999;
+}
